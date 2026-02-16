@@ -1,0 +1,2592 @@
+* {
+  padding: 0;
+  margin: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  vertical-align: middle;
+}
+
+ol,
+ul {
+  list-style-type: none;
+}
+
+ol,
+ul,
+li {
+  padding: 0;
+  margin: 0;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border: none;
+}
+
+span {
+  display: inline-block;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+span,
+small,
+div,
+section,
+header,
+nav,
+footer,
+aside,
+table,
+th,
+tr,
+td,
+tbody,
+thead,
+tfoot,
+form {
+  padding: 0;
+  margin: 0;
+}
+button {
+  border: none;
+  background: none;
+}
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  font-family: "Quicksand", sans-serif;
+  font-family: "Caveat", "cursive";
+  font-family: "Manrope", sans-serif;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* header start  */
+.nabMenu .navbar-nav .nav-item .nav-link {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 0 10px;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+  line-height: 26px;
+}
+.nabMenu .navbar-nav .nav-item .nav-link:hover {
+  color: #eb5310;
+}
+
+.nabMenu .dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.nabMenu .dropdown-menu .dropdown-item {
+  color: #000;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+
+.nabMenu .dropdown-menu .dropdown-item:hover {
+  color: #eb5310;
+}
+.nabMenu .joinBtn {
+  display: inline-block;
+  padding: 7px;
+  border-radius: 40px;
+  background: #eb5310;
+  color: #fff;
+  font-size: 13px;
+  border: 1px solid #eb5310;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+
+.nabMenu .joinBtn:hover {
+  background: transparent;
+  color: #eb5310;
+}
+
+.nabMenu .joinBtn span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  background: #fff;
+  color: #eb5310;
+}
+
+.nabMenu {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 9999;
+  transition: all linear 0.4s;
+}
+
+.scrolled {
+  background: #fff !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  color: #000;
+}
+
+.nabMenu.scrolled .navbar-nav .nav-item .nav-link {
+  color: #000;
+}
+
+.logo {
+  width: 240px;
+  height: 50px;
+  text-align: center;
+  line-height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+  background: #fff;
+}
+.srchBtn .search {
+  transition: all linear 0.4s;
+  color: #fff;
+}
+.srchBtn .search:hover {
+  color: #eb5310;
+  transition: all linear 0.4s;
+}
+
+.serchModal {
+  z-index: 9999;
+}
+
+.serchModal .modal-content {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.serchModal .modal-body form {
+  position: relative;
+  max-width: 50%;
+  margin: 0 auto;
+}
+
+.serchModal .modal-body form input {
+  width: 100%;
+  padding: 10px 40px 10px 10px;
+  border-radius: 40px;
+  background: transparent;
+  color: #ddd;
+  font-size: 13px;
+  border: 1px solid #fff;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+
+.serchModal .modal-body form button {
+  position: absolute;
+  display: inline-block;
+  top: 0px;
+  right: 0px;
+  transform: translate(-10px, 6px);
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+.bodyModal {
+  margin-top: 10% !important;
+}
+
+/* banner start  */
+.banner {
+  background: url(../images/banner-bg-shape.svg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 1;
+  min-height: 100vh;
+  overflow: hidden;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  background: rgba(30, 37, 47, 0.9);
+  z-index: -1;
+}
+.bannerImg {
+  position: relative;
+}
+.bannerImg .shape-1 {
+  position: absolute;
+  left: 60px;
+  top: 150px;
+  transform: translateY(10%);
+}
+
+.bannerImg .shape-2 {
+  position: absolute;
+  bottom: 20px;
+  right: 90px;
+  transform: translateX(-20%) translateY(-40%);
+}
+.bannerCont {
+  min-height: 100% !important;
+}
+.bannerCont .vectorImg {
+  height: 150px;
+  width: 100%;
+  overflow: hidden;
+  position: absolute;
+  left: 50px;
+  bottom: 0%;
+}
+
+.bannerCont .vectorImg img {
+  height: 100%;
+  width: 100%;
+}
+
+.bannerCont .content {
+  position: relative;
+  min-height: 100%;
+  z-index: 9;
+  padding-top: 20% !important;
+}
+
+.bannerCont .subHead {
+  color: #eb5310;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 400;
+  text-transform: capitalize;
+  display: inline-block;
+  margin-bottom: 10px;
+  font-family: "Manrope", sans-serif;
+}
+
+.bannerCont h2 {
+  color: #fff;
+  font-weight: 700;
+  text-transform: capitalize;
+  margin-bottom: 15px;
+  font-size: 58px;
+  line-height: 100%;
+  letter-spacing: -0.02em;
+  font-family: "Quicksand", sans-serif;
+}
+
+.bannerCont p {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.75;
+  margin-bottom: 30px;
+  font-family: "Manrope", sans-serif;
+  color: #fff;
+}
+
+.banner button {
+  display: inline-block;
+  padding: 7px;
+  border-radius: 40px;
+  background: #eb5310;
+  color: #fff;
+  font-size: 13px;
+  border: 1px solid #eb5310;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+
+.bannerCont button:hover {
+  background: transparent;
+  color: #eb5310;
+}
+
+.bannerCont button span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  background: #fff;
+  color: #eb5310;
+}
+
+.userPart img {
+  border: 2px solid #fff;
+  border-radius: 50%;
+  margin-left: -10px;
+}
+
+.userPart .view {
+  width: 30px;
+  height: 30px;
+  background: #000;
+  color: #eb5310;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  margin-left: -10px;
+  text-align: center;
+  line-height: 30px;
+  font-size: 12px;
+  font-family: "Manrope", sans-serif;
+  font-weight: 600;
+  transition: all linear 0.3s;
+}
+.activeTitle {
+  color: #fff;
+  font-weight: 400;
+  text-transform: capitalize;
+  font-size: 14px;
+  font-family: "Manrope", sans-serif;
+}
+.bannerImg {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3),
+    /* top = more transparent */ rgba(0, 0, 0, 1) /* নিচে full visible */
+  );
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1));
+}
+
+/* aboutPart start  */
+
+.aboutPart {
+  background: url(../images/about-img-vector-1.svg);
+  background-position: left;
+  background-repeat: no-repeat;
+  padding: 50px 0px;
+  /* position: relative; */
+}
+
+.aboutVactor {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  animation: fadeUp 15s 2s linear infinite both;
+  -webkit-animation: fadeUp 15s 2s linear infinite both;
+}
+
+@keyframes fadeUp {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-200%);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@-webkit-keyframes fadeUp {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.aboutContent .aboutSpan {
+  color: #eb5310;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  text-transform: capitalize;
+  display: inline-block;
+  margin-bottom: 10px;
+  font-family: "Manrope", sans-serif;
+}
+.aboutContent h3 {
+  color: #000;
+  font-weight: 700;
+  text-transform: capitalize;
+  margin-bottom: 15px;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: -0.02em;
+  font-family: "Quicksand", sans-serif;
+}
+.aboutContent .p {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.75;
+  margin-bottom: 30px;
+  font-family: "Manrope", sans-serif;
+  color: #434343;
+}
+
+.aboutContent .block span {
+  background: url(../images/about-block-icon-bg.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  text-align: center;
+  line-height: 40px;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.aboutContent .block h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  font-family: "Manrope", sans-serif;
+}
+
+.blockPart p {
+  color: #eb5310;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 30px;
+  font-family: "Manrope", sans-serif;
+}
+
+.blockImage {
+  border-radius: 40px;
+  overflow: hidden;
+  height: 50px;
+  min-width: 50%;
+}
+
+.blockImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.btnPartAbout .explore {
+  display: inline-block;
+  padding: 7px;
+  border-radius: 40px;
+  background: #eb5310;
+  color: #fff;
+  font-size: 13px;
+  border: 1px solid #eb5310;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+.btnPartAbout .explore:hover {
+  background: transparent;
+  color: #eb5310;
+}
+
+.btnPartAbout .explore span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  background: #fff;
+  color: #eb5310;
+}
+
+.leftfBTn span {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  background: #fff;
+  border: 1px solid #000;
+  color: #000;
+  display: inline-block;
+}
+
+.leftfBTn h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  font-family: "Manrope", sans-serif;
+}
+
+.leftfBTn p a {
+  display: inline-block;
+  color: #eb5310;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  text-decoration: none;
+}
+
+/* donatePart start  */
+.donatePart {
+  background: url(../images/donations-bg.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 100px 0;
+  position: relative;
+}
+
+.donatePart::before {
+  position: absolute;
+  right: 0;
+  top: 0;
+  content: "";
+  width: 40%;
+  height: 100%;
+  background: url(../images/donate-form-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 50% 0px 0px 50%;
+}
+.donatePart::after {
+  position: absolute;
+  right: 0;
+  top: 0;
+  content: "";
+  width: 40%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 50% 0px 0px 50%;
+}
+
+.donatRight {
+  z-index: 10;
+}
+
+.donateLeft span {
+  color: #eb5310;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.75;
+  margin-bottom: 10px;
+  font-family: "Manrope", sans-serif;
+}
+
+.donateLeft h4 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+}
+
+.sliderPart {
+  padding: 20px 20px 0;
+  border-radius: 10px;
+  background: #fff;
+  transition: all linear 0.4s;
+  border: 2px solid #fff;
+}
+
+.slideImage {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progressContainer {
+  width: 100%;
+  height: 10px;
+  background-color: #ddd;
+  border-radius: 10px;
+  margin: 10px 0;
+  border: 2px solid #eb5310;
+  position: relative;
+}
+
+.progressBar {
+  background: #eb5310;
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+  transition: width 0.5s ease-in-out;
+  position: relative;
+}
+
+.progressBar::before {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  content: "";
+  border: 4px solid #eb5310;
+  border-radius: 50%;
+  background: #fff;
+  width: 15px;
+  aspect-ratio: 1 / 1;
+}
+
+.donate-progress {
+  position: absolute;
+  transform: translate(6px, -25px);
+  right: 0%;
+  top: -6px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px !important;
+  color: #eb5310;
+  font-family: "Manrope", sans-serif;
+}
+.progress .rais {
+  font-size: 12px;
+}
+
+.slideContent h4 {
+  font-size: 18px;
+  color: #000;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 20px;
+}
+
+.slideContent p {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 20px;
+}
+
+.slideContent a {
+  display: inline-block;
+  padding: 10px 25px;
+  border-radius: 10px;
+  background: #000;
+  color: #fff;
+  font-size: 15px;
+  text-transform: capitalize;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+
+.slideContent a:hover {
+  background: #eb5310;
+  color: #fff;
+}
+.sliderPart:hover {
+  border: 2px solid #eb5310;
+}
+.sliderPart:hover .slideContent a {
+  background: #eb5310;
+  color: #fff;
+}
+/* calculatePart start  */
+.calculatePart {
+  padding: 60px 0px;
+  background: #fff;
+}
+
+.calPart {
+  border-radius: 10px;
+  padding: 20px 20px 20px 0px;
+  background: url(../images/donate-form-wrapper-bg.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.calPart:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #eb5310;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  opacity: 0.8;
+  z-index: 1;
+}
+.calculationPart {
+  border-radius: 0px 10px 10px 0px;
+  background: url(../images/donate-form-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  padding: 20px;
+  z-index: 1;
+}
+
+.calculationPart:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.8);
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  z-index: 2;
+}
+.calCont {
+  position: relative;
+  z-index: 3;
+}
+.calCont h4 {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 20px;
+}
+
+.amountPart button {
+  padding: 10px 25px;
+  border-radius: 40px;
+  background: #fff;
+  color: #000;
+  font-size: 13px;
+  border: 1px solid #fff;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+  display: inline-block;
+}
+
+.inputPart input {
+  padding: 10px 25px;
+  border-radius: 40px;
+  background: #eb5310;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+  display: inline-block;
+  width: 50%;
+}
+
+.inputPart input::placeholder {
+  color: #fff;
+}
+
+.inputPart a {
+  padding: 7px;
+  border-radius: 40px;
+  background: #eb5310;
+  color: #fff;
+  display: inline-block;
+  font-size: 14px;
+  border: 1px solid #eb5310;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+
+.inputPart a span {
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  color: #eb5310;
+  background: #fff;
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+}
+.rightCont {
+  z-index: 2;
+  position: relative;
+}
+.rightCont span.subhead {
+  display: inline-block;
+  color: #fff !important;
+  font-size: 13px;
+  font-weight: 400;
+  font-family: "Manrope", sans-serif;
+  position: relative;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+.rightCont h4 {
+  color: #fff !important;
+  font-size: 22px;
+  z-index: 1;
+  font-weight: 700;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+.donation-bar {
+  margin: 50px auto 30px;
+  font-family: sans-serif;
+}
+
+.range-wrap {
+  position: relative;
+  height: 6px;
+}
+
+.track {
+  position: absolute;
+  width: 100%;
+  height: 6px;
+  background: transparent;
+  border: 1px solid #fff;
+  border-radius: 10px;
+}
+
+.fill {
+  position: absolute;
+  height: 6px;
+  background: #fff;
+  border-radius: 10px;
+  width: 0%;
+}
+
+.thumb {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thumb span {
+  position: absolute;
+  top: -30px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  font-family: "Manrope", sans-serif;
+}
+
+.labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: bold;
+  font-family: "Manrope", sans-serif;
+}
+
+/* servicePart start  */
+.servicePart {
+  background: #1e252f;
+  padding: 60px 0;
+  position: relative;
+  z-index: 1;
+}
+.servicePart::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  content: "";
+  background: url(../images/stats-events-bg-shape.svg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  opacity: 0.1;
+}
+
+.serviceBox {
+  position: relative;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 1px solid #434343;
+  overflow: hidden;
+}
+
+.serviceBox:hover img {
+  opacity: 0.4;
+  z-index: 1;
+}
+
+.serviceCont {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+  background: #1e252f;
+  border-radius: 50%;
+  transition: all linear 0.3s;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 0 20px;
+  transition: all linear 0.3s;
+}
+
+.serviceCont i {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+.serviceCont span.number {
+  font-size: 40px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+.serviceCont span.text {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+}
+
+.serviceBox:hover .serviceCont {
+  background: transparent;
+}
+.informationHead {
+  background: url(../images/events-vector-1.png);
+  background-size: contain;
+  background-position: top center;
+  background-repeat: no-repeat;
+  padding: 60px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.infoHead span {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+}
+.infoHead h3 {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+}
+
+.infoBtn a {
+  display: inline-block;
+  padding: 7px;
+  background: #eb5310;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  border-radius: 40px;
+  transition: all linear 0.4s;
+  border: 1px solid #eb5310;
+}
+
+.infoBtn a:hover {
+  background: transparent;
+  color: #eb5310;
+}
+
+.infoBtn a span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  background: #fff;
+  color: #eb5310;
+}
+.serItem {
+  border-radius: 10px;
+  padding: 20px;
+  background: #fff;
+  transition: all linear 0.4s;
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.seritemImage {
+  max-width: 40%;
+  max-height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.seritemImage a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.seritemImage a img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.seritemCont {
+  max-width: 60%;
+  height: 100%;
+}
+.seritemCont h4 a {
+  display: inline-block;
+  font-size: 20px;
+  text-transform: capitalize;
+  color: #000;
+  font-weight: 600;
+  margin-bottom: 10px;
+  transition: all linear 0.4s;
+}
+.seritemCont h4 a:hover {
+  color: #eb5310;
+}
+.seritemCont p {
+  font-size: 12px;
+  text-transform: capitalize;
+  font-weight: 400;
+}
+
+.infoBtn .venue {
+  color: #eb5310;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+}
+
+.infoBtn p {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* volunteerPart start  */
+.volunteerPart {
+  padding: 100px 0px;
+  background: #fff;
+}
+.div {
+  padding: 50px;
+  border-radius: 30px;
+  background: url(../images/stats-events-bg-shape.svg);
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.div:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  content: "";
+  background: #f1f1f1;
+  border-radius: 30px;
+  opacity: 0.8;
+}
+
+.volunteerImage {
+  border-radius: 30px;
+  position: relative;
+}
+
+.volunteerImage img {
+  border-radius: 30px;
+}
+
+.volunteerImage:after {
+  position: absolute;
+  top: 20px;
+  left: -20px;
+  width: 100%;
+  height: 100%;
+  border: 3px solid #eb5310;
+  content: "";
+  border-radius: 30px;
+}
+
+.volunteerCont {
+  z-index: 2;
+  position: relative;
+}
+.volunteerCont h5 {
+  color: #eb5310;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+
+.volunteerCont h3 {
+  color: #000;
+  font-size: 30px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+.volunteerCont p {
+  color: #000;
+  font-size: 15px;
+  font-weight: 400;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+
+.quest .accordion .accordion-item {
+  border-radius: 20px;
+  border: 2px solid #ddd;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+.quest .accordion .accordion-item .accordion-button {
+  background: transparent;
+  color: #000;
+  border: none;
+  box-shadow: none;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+}
+
+.quest .accordion .accordion-item .accordion-body {
+  color: #000;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Manrope", sans-serif;
+}
+.quest .accordion .accordion-item .accordion-button:focus {
+  background: transparent;
+  color: #eb5310;
+  border: none;
+  box-shadow: none;
+}
+.quest .accordion .accordion-item .accordion-button.active {
+  background: transparent;
+  color: #eb5310;
+  border: none;
+  box-shadow: none;
+}
+
+/* teamPart start  */
+.teamPart {
+  padding: 20px 0px 50px;
+  background: #fff;
+}
+.teamhead h5 {
+  color: #eb5310;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+.teamhead h3 {
+  color: #000;
+  font-size: 36px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 40px;
+}
+
+.teamhead a {
+  padding: 7px;
+  background: #eb5310;
+  color: #fff;
+  border-radius: 40px;
+  border: 1px solid #eb5310;
+  font-weight: 600;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.4s;
+  display: inline-block;
+}
+
+.teamhead a span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30px;
+  background: #fff;
+  color: #eb5310;
+  transition: all linear 0.4s;
+}
+.teamhead a:hover {
+  background: transparent;
+  color: #eb5310;
+}
+
+.teamhead a:hover span {
+  background: #eb5310;
+  color: aliceblue;
+}
+
+.teamProf {
+  position: relative;
+  transition: all linear 0.4s;
+  overflow: hidden;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.teamCont {
+  transition: all linear 0.4s;
+  background: #f1f1f1;
+}
+.teamImage {
+  position: relative;
+  z-index: 1;
+}
+
+.imgOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 1));
+  transition: all linear 0.4s;
+  padding-bottom: 20px;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.imgOverlay ul li a {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  color: #fff;
+  text-align: center;
+  line-height: 30px;
+  margin: 0px 5px;
+  transition: all linear 0.4s;
+}
+.imgOverlay ul li a:hover {
+  background: #eb5310;
+  border-color: #eb5310;
+}
+
+.teamProf:hover .imgOverlay {
+  opacity: 1;
+  visibility: visible;
+}
+
+.teamProf:hover .teamCont {
+  background: #eb5310;
+  color: #fff;
+}
+/* teamPart end  */
+
+/* testPart start  */
+.testPart {
+  padding: 70px 0px;
+  background: #f1f1f1;
+}
+
+.testHead h5 {
+  color: #eb5310;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+.testHead h3 {
+  color: #000;
+  font-size: 36px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 40px;
+}
+.testItem {
+  border-radius: 30px;
+  background: #fff;
+  padding: 20px;
+}
+
+.testImage {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+.testImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+.testCont h4 {
+  color: #000;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+}
+
+.testCont p.p {
+  margin: 0;
+  font-size: 16px;
+  color: #000;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+}
+
+.testItem span i {
+  color: #eb5310;
+}
+
+.testItem p {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #000;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 20px;
+}
+
+.qouted {
+  font-size: 30px;
+}
+
+/* newsPart start  */
+.newsPart {
+  padding: 80px 0px 30px;
+  background: #fff;
+}
+
+.newsHead {
+  padding-left: 100px;
+  position: relative;
+}
+
+.newsHead h5 {
+  color: #eb5310;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+.newsHead h3 {
+  color: #000;
+  font-size: 36px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+
+.newsHead p {
+  font-size: 16px;
+  color: #000;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 30px;
+}
+
+.owlBtn button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  display: inline-block;
+  color: #eb5310;
+  text-align: center;
+  line-height: 30px;
+  margin: 0px 5px;
+  transition: all linear 0.4s;
+}
+.owlBtn button:hover {
+  background: #eb5310;
+  border-color: #eb5310;
+  color: #fff;
+}
+
+.newsPost {
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 0 1px 1px #ddd;
+  transition: all linear 0.4s;
+  position: relative;
+}
+.authorPart {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+.authorPart span {
+  color: #1e252f;
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.authorPart span i {
+  color: #eb5310;
+}
+.newsSlider .owl-stage-outer {
+  padding: 5px;
+}
+.date {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 50px;
+  height: 80px;
+  background: #eb5310;
+  text-align: center;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translate(-20px, -20px);
+}
+
+.date h4 {
+  color: #fff;
+  font-size: 20px;
+  text-transform: capitalize;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 0px;
+}
+
+.date p {
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 0px;
+}
+
+.blogCont h4 a {
+  display: inline-block;
+  color: #1e252f;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.4s;
+}
+.blogCont h4 a:hover {
+  color: #eb5310;
+}
+.blogCont a {
+  font-size: 16px;
+  color: #eb5310;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+  display: inline-block;
+}
+
+/* donatSlider start  */
+.donatSlider {
+  padding: 60px 0px 80px;
+  background: #fff;
+}
+
+.donItem {
+  position: relative;
+  transition: all linear 0.4s;
+  overflow: hidden;
+}
+
+.donOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: rgba(235, 83, 16, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: all linear 0.4s;
+}
+.donItem:hover .donOverlay {
+  opacity: 1;
+}
+.donOverlay a {
+  display: inline-block;
+  color: #fff;
+  font-size: 30px;
+  transition: all linear 0.4s;
+}
+
+.donOverlay a:hover {
+  color: #1e252f;
+}
+
+/* footer start  */
+.foterTop {
+  padding: 50px 0px;
+  background: #1e252f;
+  position: relative;
+}
+
+.footerCont {
+  padding: 20px;
+  background: #eb5310;
+  border-radius: 20px;
+  position: relative;
+  margin-top: -90px;
+}
+
+.ftAddress span {
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  color: #eb5310;
+  background: #fff;
+}
+
+.ftAddress h5 {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 0px;
+}
+
+.ftAddress p {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 0px;
+}
+
+.foterAbout p {
+  color: #ddd;
+  font-size: 14px;
+  font-weight: 700;
+  font-family: "Quicksand", sans-serif;
+  margin-bottom: 20px;
+}
+
+.foterAbout ul li a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid #ddd;
+  color: #ddd;
+  text-align: center;
+  line-height: 40px;
+  transition: all linear 0.4s;
+}
+.foterAbout ul li a:hover {
+  background: #eb5310;
+  color: #fff;
+  border-color: #eb5310;
+}
+
+.footerLink h4 {
+  position: relative;
+  display: inline-block;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 20px;
+}
+
+.footerLink h4:before {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transform: translate(0, 5px);
+  width: 20px;
+  height: 2px;
+  background: #eb5310;
+  content: "";
+}
+
+.footerLink h4:after {
+  position: absolute;
+  left: 0px;
+  bottom: 0px;
+  transform: translate(30px, 5px);
+  width: 70px;
+  height: 2px;
+  background: #eb5310;
+  content: "";
+}
+
+.footerLink .link li .linkItem {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #ddd;
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: 500;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.4s;
+}
+
+.footerLink .link li .linkItem:hover {
+  color: #eb5310;
+}
+
+.ftPostCont span {
+  color: #fff;
+}
+
+.ftPostCont p a {
+  display: inline-block;
+  color: #ddd;
+  font-size: 13px;
+  text-transform: capitalize;
+  font-weight: 500;
+  transition: all linear 0.4s;
+}
+
+.ftPostCont p a:hover {
+  color: #eb5310;
+}
+
+.ftPostImg {
+  max-width: 60px;
+  overflow: hidden;
+  max-height: 100%;
+  border-radius: 10px;
+}
+
+.ftPostImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.footerContact p a {
+  display: inline-block;
+  color: #ddd;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  transition: all linear 0.4s;
+}
+
+.footerContact p a:hover {
+  color: #eb5310;
+}
+
+.footerLink form .contactForm {
+  position: relative;
+}
+
+.footerLink form .contactForm input[type="email"] {
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 0px 40px 0px 20px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.footerLink form .contactForm input[type="email"]::placeholder {
+  color: #434343;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.footerLink form .contactForm button {
+  position: absolute;
+  right: 2px;
+  top: 2px;
+  height: 46px;
+  width: 50px;
+  border-radius: 10px;
+  background: #eb5310;
+  opacity: 0.8;
+  color: #fff;
+  border: none;
+  transition: all linear 0.4s;
+}
+.footerLink form .contactForm button:hover {
+  opacity: 1;
+  color: #fff;
+}
+
+.footerLink form .contactForm input[type="checkbox"] {
+  margin-right: 10px;
+  max-width: 20px;
+}
+
+.footerLink form .contactForm span {
+  display: inline-block;
+  color: #ddd;
+  font-size: 14px;
+  font-weight: 500;
+}
+.ftBottom {
+  padding: 10px 0px;
+  background: #eb5310;
+}
+
+.copy p {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 0px;
+}
+.privecy ul li a {
+  color: #fff;
+  font-size: 14px;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+/* aboutPageBanner start  */
+.aboutPageBanner {
+  background: url(../images/breadcrumb-bg.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  z-index: 1;
+  padding: 150px 0px;
+}
+
+.aboutPageBanner::before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(39, 43, 51, 0.8);
+  content: "";
+  z-index: -1;
+}
+
+.aboutPageHead h1 {
+  color: #fff;
+  font-size: 50px;
+  font-weight: 700;
+  text-transform: capitalize;
+  font-family: "Quicksand", sans-serif;
+  margin-bottom: 20px;
+}
+.aboutPageHead .pageBannerbTn {
+  padding: 5px 10px;
+  border-radius: 30px;
+  background: #434343;
+  display: inline-block;
+}
+
+.aboutPageHead .pageBannerbTn ul li a {
+  display: inline-block;
+  color: #fff;
+  font-size: 15px;
+  text-transform: capitalize;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.4s;
+  position: relative;
+  margin-right: 20px;
+}
+.aboutPageHead .pageBannerbTn ul li {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.4s;
+}
+.aboutPageHead .pageBannerbTn ul li a:before {
+  position: absolute;
+  right: -15px;
+  top: -3px;
+  content: ">";
+  color: #fff;
+  font-size: 18px;
+  text-transform: capitalize;
+  font-weight: 600;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.4s;
+}
+.quotePart {
+  padding: 50px 0px;
+  background: url(../images/cta-bg.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  z-index: 1;
+}
+.quotePart::before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(39, 43, 51, 0.5);
+  content: "";
+  z-index: -1;
+}
+.qouteImg {
+  position: relative;
+  max-width: 200px;
+}
+.quotePart::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  top: auto;
+  bottom: -1px;
+  background-color: #fff;
+  height: clamp(18px, 1.26vw, 24px);
+  z-index: 3;
+  clip-path: polygon(
+    2.072% 58.88%,
+    0.663% 8.583%,
+    0.663% 8.583%,
+    0.599% 6.547%,
+    0.532% 4.961%,
+    0.464% 3.824%,
+    0.395% 3.138%,
+    0.326% 2.901%,
+    0.256% 3.115%,
+    0.187% 3.779%,
+    0.119% 4.894%,
+    0.052% 6.459%,
+    -0.012% 8.474%,
+    -0.012% 8.474%,
+    -0.186% 16.768%,
+    -0.307% 27.049%,
+    -0.377% 38.645%,
+    -0.4% 50.88%,
+    -0.378% 63.081%,
+    -0.313% 74.575%,
+    -0.208% 84.688%,
+    -0.065% 92.745%,
+    0.113% 98.074%,
+    0.324% 100%,
+    99.958% 100%,
+    99.958% 100%,
+    100.041% 99.172%,
+    100.107% 96.909%,
+    100.157% 93.544%,
+    100.189% 89.411%,
+    100.204% 84.843%,
+    100.201% 80.173%,
+    100.179% 75.734%,
+    100.139% 71.859%,
+    100.079% 68.881%,
+    100% 67.134%,
+    100% 67.134%,
+    99.992% 67.05%,
+    99.984% 66.985%,
+    99.975% 66.938%,
+    99.967% 66.909%,
+    99.959% 66.899%,
+    99.951% 66.907%,
+    99.943% 66.934%,
+    99.934% 66.979%,
+    99.926% 67.042%,
+    99.918% 67.124%,
+    97.8% 90.796%,
+    97.8% 90.796%,
+    97.64% 92.232%,
+    97.479% 92.959%,
+    97.318% 92.983%,
+    97.158% 92.31%,
+    96.999% 90.945%,
+    96.841% 88.893%,
+    96.686% 86.16%,
+    96.534% 82.751%,
+    96.384% 78.672%,
+    96.239% 73.928%,
+    95.2% 37.278%,
+    95.2% 37.278%,
+    94.979% 30.391%,
+    94.752% 25.034%,
+    94.519% 21.208%,
+    94.283% 18.913%,
+    94.045% 18.147%,
+    93.808% 18.913%,
+    93.572% 21.208%,
+    93.339% 25.034%,
+    93.112% 30.391%,
+    92.891% 37.278%,
+    92.261% 59.493%,
+    92.261% 59.493%,
+    92.042% 66.349%,
+    91.815% 71.69%,
+    91.584% 75.516%,
+    91.349% 77.827%,
+    91.113% 78.623%,
+    90.876% 77.903%,
+    90.641% 75.666%,
+    90.409% 71.914%,
+    90.183% 66.645%,
+    89.963% 59.859%,
+    89.319% 37.402%,
+    89.319% 37.402%,
+    89.095% 30.521%,
+    88.865% 25.206%,
+    88.629% 21.456%,
+    88.391% 19.269%,
+    88.15% 18.646%,
+    87.911% 19.584%,
+    87.673% 22.083%,
+    87.438% 26.14%,
+    87.21% 31.756%,
+    86.988% 38.93%,
+    86.47% 57.845%,
+    86.47% 57.845%,
+    86.25% 64.986%,
+    86.022% 70.586%,
+    85.789% 74.644%,
+    85.553% 77.157%,
+    85.314% 78.124%,
+    85.075% 77.544%,
+    84.837% 75.417%,
+    84.603% 71.739%,
+    84.373% 66.51%,
+    84.15% 59.728%,
+    83.465% 36.091%,
+    83.465% 36.091%,
+    83.245% 29.404%,
+    83.019% 24.221%,
+    82.789% 20.54%,
+    82.555% 18.362%,
+    82.319% 17.685%,
+    82.084% 18.51%,
+    81.85% 20.836%,
+    81.62% 24.662%,
+    81.395% 29.988%,
+    81.177% 36.814%,
+    80.541% 59.258%,
+    80.541% 59.258%,
+    80.32% 66.145%,
+    80.092% 71.502%,
+    79.86% 75.328%,
+    79.624% 77.624%,
+    79.386% 78.389%,
+    79.148% 77.624%,
+    78.912% 75.328%,
+    78.68% 71.502%,
+    78.452% 66.145%,
+    78.231% 59.258%,
+    77.622% 37.762%,
+    77.622% 37.762%,
+    77.399% 30.811%,
+    77.169% 25.423%,
+    76.934% 21.598%,
+    76.695% 19.335%,
+    76.455% 18.633%,
+    76.216% 19.492%,
+    75.978% 21.912%,
+    75.743% 25.89%,
+    75.514% 31.428%,
+    75.292% 38.525%,
+    74.746% 58.251%,
+    74.746% 58.251%,
+    74.525% 65.316%,
+    74.297% 70.838%,
+    74.063% 74.817%,
+    73.827% 77.251%,
+    73.588% 78.141%,
+    73.349% 77.484%,
+    73.112% 75.28%,
+    72.877% 71.529%,
+    72.648% 66.23%,
+    72.426% 59.381%,
+    71.782% 36.914%,
+    71.782% 36.914%,
+    71.561% 30.097%,
+    71.333% 24.813%,
+    71.1% 21.061%,
+    70.864% 18.84%,
+    70.626% 18.151%,
+    70.388% 18.993%,
+    70.152% 21.365%,
+    69.92% 25.267%,
+    69.693% 30.697%,
+    69.472% 37.656%,
+    68.878% 58.88%,
+    68.878% 58.88%,
+    68.658% 65.839%,
+    68.431% 71.27%,
+    68.198% 75.171%,
+    67.962% 77.543%,
+    67.725% 78.385%,
+    67.487% 77.696%,
+    67.251% 75.476%,
+    67.018% 71.724%,
+    66.79% 66.439%,
+    66.569% 59.622%,
+    65.904% 36.446%,
+    65.904% 36.446%,
+    65.685% 29.691%,
+    65.46% 24.436%,
+    65.229% 20.684%,
+    64.995% 18.432%,
+    64.76% 17.681%,
+    64.525% 18.432%,
+    64.291% 20.684%,
+    64.061% 24.436%,
+    63.835% 29.69%,
+    63.616% 36.446%,
+    62.949% 59.722%,
+    62.949% 59.722%,
+    62.728% 66.526%,
+    62.501% 71.804%,
+    62.268% 75.556%,
+    62.033% 77.783%,
+    61.795% 78.485%,
+    61.558% 77.663%,
+    61.323% 75.317%,
+    61.091% 71.447%,
+    60.864% 66.054%,
+    60.644% 59.138%,
+    60.023% 37.07%,
+    60.023% 37.07%,
+    59.801% 30.104%,
+    59.572% 24.687%,
+    59.339% 20.817%,
+    59.101% 18.495%,
+    58.862% 17.722%,
+    58.623% 18.495%,
+    58.386% 20.817%,
+    58.152% 24.687%,
+    57.923% 30.104%,
+    57.702% 37.07%,
+    57.091% 58.763%,
+    57.091% 58.763%,
+    56.869% 65.728%,
+    56.64% 71.146%,
+    56.407% 75.015%,
+    56.169% 77.337%,
+    55.93% 78.111%,
+    55.691% 77.337%,
+    55.454% 75.015%,
+    55.22% 71.146%,
+    54.992% 65.728%,
+    54.77% 58.763%,
+    54.166% 37.312%,
+    54.166% 37.312%,
+    53.943% 30.315%,
+    53.713% 24.882%,
+    53.478% 21.012%,
+    53.239% 18.707%,
+    52.999% 17.964%,
+    52.759% 18.785%,
+    52.521% 21.168%,
+    52.286% 25.114%,
+    52.056% 30.622%,
+    51.834% 37.692%,
+    51.265% 58.141%,
+    51.265% 58.141%,
+    51.043% 65.211%,
+    50.813% 70.719%,
+    50.578% 74.664%,
+    50.34% 77.048%,
+    50.1% 77.868%,
+    49.86% 77.126%,
+    49.621% 74.82%,
+    49.386% 70.951%,
+    49.156% 65.518%,
+    48.933% 58.521%,
+    48.323% 36.832%,
+    48.323% 36.832%,
+    48.102% 29.898%,
+    47.874% 24.496%,
+    47.642% 20.627%,
+    47.406% 18.289%,
+    47.168% 17.485%,
+    46.93% 18.213%,
+    46.694% 20.475%,
+    46.461% 24.27%,
+    46.233% 29.599%,
+    46.012% 36.463%,
+    45.362% 59.269%,
+    45.362% 59.269%,
+    45.141% 66.146%,
+    44.912% 71.481%,
+    44.679% 75.276%,
+    44.442% 77.532%,
+    44.204% 78.247%,
+    43.965% 77.423%,
+    43.729% 75.06%,
+    43.496% 71.158%,
+    43.268% 65.718%,
+    43.047% 58.741%,
+    42.456% 37.657%,
+    42.456% 37.657%,
+    42.236% 30.697%,
+    42.009% 25.267%,
+    41.777% 21.365%,
+    41.541% 18.993%,
+    41.303% 18.152%,
+    41.065% 18.84%,
+    40.829% 21.061%,
+    40.596% 24.813%,
+    40.369% 30.097%,
+    40.147% 36.914%,
+    39.489% 59.859%,
+    39.489% 59.859%,
+    39.269% 66.645%,
+    39.043% 71.914%,
+    38.811% 75.666%,
+    38.576% 77.903%,
+    38.339% 78.623%,
+    38.103% 77.827%,
+    37.868% 75.516%,
+    37.637% 71.69%,
+    37.41% 66.349%,
+    37.191% 59.493%,
+    36.568% 37.517%,
+    36.568% 37.517%,
+    36.346% 30.599%,
+    36.117% 25.227%,
+    35.884% 21.401%,
+    35.646% 19.121%,
+    35.408% 18.387%,
+    35.169% 19.199%,
+    34.932% 21.555%,
+    34.698% 25.457%,
+    34.47% 30.903%,
+    34.248% 37.894%,
+    33.654% 59.112%,
+    33.654% 59.112%,
+    33.435% 66.04%,
+    33.209% 71.456%,
+    32.978% 75.357%,
+    32.743% 77.744%,
+    32.507% 78.615%,
+    32.27% 77.97%,
+    32.035% 75.808%,
+    31.803% 72.128%,
+    31.576% 66.929%,
+    31.355% 60.211%,
+    30.67% 36.564%,
+    30.67% 36.564%,
+    30.448% 29.815%,
+    30.219% 24.601%,
+    29.986% 20.922%,
+    29.75% 18.777%,
+    29.512% 18.164%,
+    29.274% 19.082%,
+    29.039% 21.531%,
+    28.807% 25.51%,
+    28.58% 31.016%,
+    28.36% 38.05%,
+    27.807% 58.011%,
+    27.807% 58.011%,
+    27.585% 65.108%,
+    27.356% 70.646%,
+    27.122% 74.625%,
+    26.883% 77.044%,
+    26.643% 77.903%,
+    26.403% 77.201%,
+    26.165% 74.938%,
+    25.93% 71.113%,
+    25.7% 65.725%,
+    25.477% 58.775%,
+    24.874% 37.517%,
+    24.874% 37.517%,
+    24.653% 30.599%,
+    24.424% 25.227%,
+    24.19% 21.401%,
+    23.953% 19.121%,
+    23.714% 18.387%,
+    23.475% 19.199%,
+    23.238% 21.555%,
+    23.005% 25.457%,
+    22.776% 30.903%,
+    22.555% 37.894%,
+    21.954% 59.34%,
+    21.954% 59.34%,
+    21.736% 66.238%,
+    21.511% 71.638%,
+    21.281% 75.539%,
+    21.048% 77.94%,
+    20.812% 78.839%,
+    20.577% 78.237%,
+    20.343% 76.132%,
+    20.112% 72.522%,
+    19.885% 67.407%,
+    19.665% 60.786%,
+    18.931% 35.751%,
+    18.931% 35.751%,
+    18.711% 29.129%,
+    18.485% 24.014%,
+    18.254% 20.405%,
+    18.02% 18.299%,
+    17.784% 17.697%,
+    17.549% 18.597%,
+    17.315% 20.998%,
+    17.085% 24.899%,
+    16.86% 30.299%,
+    16.642% 37.197%,
+    16.042% 58.643%,
+    16.042% 58.643%,
+    15.82% 65.633%,
+    15.592% 71.079%,
+    15.358% 74.981%,
+    15.121% 77.338%,
+    14.883% 78.149%,
+    14.644% 77.415%,
+    14.406% 75.135%,
+    14.173% 71.31%,
+    13.944% 65.938%,
+    13.722% 59.019%,
+    13.127% 38.011%,
+    13.127% 38.011%,
+    12.902% 31.028%,
+    12.671% 25.624%,
+    12.435% 21.8%,
+    12.195% 19.554%,
+    11.954% 18.885%,
+    11.713% 19.793%,
+    11.474% 22.277%,
+    11.238% 26.335%,
+    11.008% 31.967%,
+    10.785% 39.172%,
+    10.288% 57.364%,
+    10.288% 57.364%,
+    10.065% 64.569%,
+    9.835% 70.201%,
+    9.6% 74.259%,
+    9.36% 76.743%,
+    9.119% 77.651%,
+    8.878% 76.982%,
+    8.638% 74.736%,
+    8.402% 70.912%,
+    8.171% 65.508%,
+    7.946% 58.525%,
+    7.338% 37.044%,
+    7.338% 37.044%,
+    7.118% 30.188%,
+    6.892% 24.846%,
+    6.66% 21.02%,
+    6.426% 18.709%,
+    6.189% 17.913%,
+    5.952% 18.634%,
+    5.718% 20.87%,
+    5.486% 24.622%,
+    5.259% 29.891%,
+    5.039% 36.677%,
+    4.381% 59.622%,
+    4.381% 59.622%,
+    4.16% 66.439%,
+    3.932% 71.724%,
+    3.699% 75.476%,
+    3.463% 77.696%,
+    3.225% 78.385%,
+    2.988% 77.543%,
+    2.752% 75.171%,
+    2.52% 71.27%,
+    2.292% 65.839%,
+    2.072% 58.88%
+  );
+}
+.qoutedHead {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+.qoutedHead h5 {
+  color: #eb5310;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+.qoutedHead h3 {
+  color: #fff;
+  font-size: 60px;
+  font-weight: 700;
+  font-family: "Quicksand", sans-serif;
+  margin-bottom: 10px;
+}
+.qoutedHead a {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  padding: 5px;
+  border-radius: 40px;
+  background: #eb5310;
+  display: inline-block;
+  border: 1px solid #eb5310;
+  transition: all linear 0.3s;
+}
+.qoutedHead a:hover {
+  background: transparent;
+  color: #eb5310;
+}
+
+.qoutedHead a span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #fff;
+  display: inline-block;
+  text-align: center;
+  line-height: 30px;
+  color: #eb5310 !important;
+  font-size: 12px;
+  margin-right: 10px;
+  transition: all linear 0.3s;
+}
+/* serviceDetails start  */
+.serviceDetails {
+  padding: 100px 0px;
+  background: #fff;
+}
+
+.detailImg {
+  border-radius: 30px;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.detailContOne h4 {
+  color: #1e252f;
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-transform: capitalize;
+  font-family: "Quicksand", sans-serif;
+}
+.detailContOne p {
+  color: #1e252f;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  font-family: "Manrope", sans-serif;
+}
+
+.detailContOne h5 {
+  color: #1e252f;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+}
+
+.vedioThumbnail {
+  border-radius: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.vedioThumbnail a {
+  display: inline-block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #eb5310;
+  text-align: center;
+  line-height: 100px;
+  color: #fff;
+  font-size: 15px;
+  transition: all linear 0.3s;
+}
+
+.vedioThumbnail a:hover {
+  background: #fff;
+  color: #eb5310;
+}
+
+.detailContOne ul li {
+  font-size: 16px;
+  font-weight: 400;
+  color: #1e252f;
+  margin-bottom: 10px;
+  font-family: "Manrope", sans-serif;
+}
+/* serviceDetails end  */
+
+/* donateDetails start  */
+.donateDetails {
+  padding: 70px 0px;
+  background: #fff;
+}
+
+.eventsPart {
+  padding: 80px 0px;
+  background: #fff;
+}
+
+.contactDetail {
+  padding: 80px 0px;
+  background: #fff;
+}
+
+.contactBox {
+  padding: 20px;
+  background: #f1f1f1;
+  border-radius: 30px;
+  margin-bottom: 20px;
+}
+
+.contactBox span {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #eb5310;
+  color: #fff;
+  font-size: 20px;
+  line-height: 60px;
+  text-align: center;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+.contactBox p {
+  color: #1e252f;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Manrope", sans-serif;
+  margin-bottom: 10px;
+}
+
+.contactBox h5 a {
+  display: inline-block;
+  color: #1e252f;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: "Manrope", sans-serif;
+  transition: all linear 0.3s;
+}
+.contactBox h5 a:hover {
+  color: #eb5310;
+}
+
+/* regForm start  */
+.regForm {
+  padding: 80px 0px;
+  background: #fff;
+}
+
+.regHead h5 {
+  font-size: 16px;
+  color: #eb5310;
+  font-weight: 500;
+  margin-bottom: 10px;
+  font-family: "Manrope", monospace;
+}
+
+.regHead h4 {
+  font-size: 30px;
+  color: #1e252f;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: "Quicksand", sans-serif;
+}
+
+.regHead form {
+  max-width: 60%;
+  margin: 0 auto;
+}
+
+.regHead form input {
+  height: 40px;
+  padding: 10px;
+  background: #f1f1f1;
+}
+
+.regForm form textarea {
+  background: #f1f1f1;
+  padding: 10px;
+}
+.regForm form input::placeholder,
+.regForm form textarea::placeholder {
+  font-size: 14px;
+  color: #222;
+  text-transform: capitalize;
+  font-weight: 400;
+  font-family: "Manrope", sans-serif;
+}
+
+.regForm form button {
+  display: inline-block;
+  padding: 5px;
+  border-radius: 40px;
+  background: #eb5310;
+  color: #fff;
+  transition: all linear 0.4s;
+  border: 1px solid #eb5310;
+  font-size: 15px;
+  font-weight: 500;
+  text-transform: capitalize;
+  font-family: "Manrope", sans-serif;
+}
+.regForm form button:hover {
+  background: transparent;
+  color: #eb5310;
+}
+
+.regForm form button span {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #fff;
+  color: #eb5310;
+  display: inline-block;
+  margin-right: 5px;
+  text-align: center;
+  line-height: 30px;
+  transition: all linear 0.4s;
+}
+.regForm form button:hover span {
+  background: #eb5310;
+  color: #fff;
+}

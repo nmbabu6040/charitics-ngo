@@ -1,0 +1,228 @@
+/* 320px device  */
+@media (max-width: 320px) {
+  .navbar-toggler {
+    padding: 3px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    line-height: 1;
+    background-color: #eb5310;
+  }
+  .logo {
+    width: 150px;
+  }
+  .logo img {
+    width: 100px;
+  }
+
+  .shape-1,
+  .shape-2 {
+    display: none;
+  }
+  .vectorImg {
+    display: none;
+  }
+  .bannerCont {
+    padding-bottom: 50px;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+  .bannerCont h2 {
+    font-size: 22px;
+  }
+  .bannerCont p {
+    font-size: 12px;
+  }
+  .banner {
+    overflow-x: hidden !important;
+  }
+
+  .bannerBtn {
+    flex-direction: column !important;
+  }
+
+  .aboutContent h3 {
+    font-size: 26px;
+  }
+
+  .aboutBlock {
+    flex-direction: column;
+  }
+
+  .btnPartAbout {
+    margin-top: 10px;
+    flex-direction: column !important;
+  }
+
+  .donate_head h4 {
+    font-size: 22px;
+  }
+
+  .inputPart {
+    flex-direction: column;
+  }
+
+  .inputPart input {
+    width: 100% !important;
+    margin-bottom: 10px;
+  }
+
+  .informationHead {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .serItem {
+    flex-direction: column;
+  }
+  .seritemCont,
+  .seritemImage {
+    max-width: 100% !important;
+  }
+
+  .div {
+    padding: 20px;
+  }
+
+  .quest .accordion .accordion-item .accordion-button {
+    font-size: 14px;
+  }
+
+  .teamhead {
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+
+  .newsHead {
+    padding-left: 0;
+  }
+
+  .footerCont {
+    flex-direction: column;
+  }
+
+  .privecy ul {
+    display: flex !important;
+    justify-content: start !important;
+  }
+}
+
+@media (min-width: 320.1px) and (max-width: 576px) {
+  .navbar-toggler {
+    padding: 3px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    line-height: 1;
+    background-color: #eb5310;
+  }
+  .logo {
+    width: 150px;
+  }
+  .logo img {
+    width: 100px;
+  }
+
+  .shape-1,
+  .shape-2 {
+    display: none;
+  }
+  .vectorImg {
+    display: none;
+  }
+  .bannerCont {
+    padding-bottom: 50px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .bannerCont h2 {
+    font-size: 22px;
+  }
+  .bannerCont p {
+    font-size: 12px;
+  }
+
+  .bannerCont .content {
+    padding-top: 5% !important;
+  }
+
+  .teamhead {
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+
+  .newsHead {
+    padding-left: 0;
+  }
+
+  .footerCont {
+    flex-direction: column;
+  }
+  .privecy ul {
+    display: flex !important;
+    justify-content: start !important;
+  }
+}
+
+@media (min-width: 576.1px) and (max-width: 768px) {
+  .navbar-toggler {
+    padding: 3px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 20px;
+    line-height: 1;
+    background-color: #eb5310;
+  }
+
+  .shape-1,
+  .shape-2 {
+    display: none;
+  }
+  .vectorImg {
+    display: none;
+  }
+  .bannerCont {
+    padding-bottom: 50px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    padding-top: 100px;
+  }
+  .bannerCont h2 {
+    font-size: 22px;
+  }
+  .bannerCont p {
+    font-size: 12px;
+  }
+
+  .serItem {
+    flex-direction: column;
+  }
+  .seritemCont,
+  .seritemImage {
+    max-width: 100% !important;
+  }
+
+  .teamhead h3 {
+    font-size: 24px;
+  }
+
+  .newsHead {
+    padding-left: 0;
+  }
+}
+
+@media (min-width: 768.1px) and (max-width: 992px) {
+  .logo {
+    width: 150px;
+  }
+  .logo img {
+    width: 100px;
+  }
+
+  .bannerCont {
+    min-height: 100%;
+  }
+}
